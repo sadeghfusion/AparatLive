@@ -1,4 +1,3 @@
-
 const channelInput = document.getElementById("channel");
 const playBtn = document.getElementById("playBtn");
 
